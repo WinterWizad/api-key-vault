@@ -21,6 +21,8 @@ dist-ssr
 server/database.sqlite
 *.sqlite
 *.sqlite3
+# ...except the blank schema+provider seed used to bootstrap a fresh deploy
+!server/database.seed.sqlite
 
 # Editor directories and files
 .vscode/*

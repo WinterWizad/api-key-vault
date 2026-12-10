@@ -86,6 +86,8 @@ docker run -p 3001:3001 -v vault-data:/data \
 
 Generate both secrets with a CSPRNG. `ENCRYPTION_KEY` must stay stable for the life of the data, or stored values can no longer be decrypted.
 
+On first boot against an empty volume the app copies `server/database.seed.sqlite` into place. That file ships the schema and the stock provider catalogue only — no accounts, no keys, no tokens — so a fresh instance starts with a usable provider list and an empty vault.
+
 ## API surface
 
 | Group | Endpoints |
