@@ -2,6 +2,9 @@
 
 **One dashboard for every model key.** A self-hosted vault that gives a team a single place to store, rotate, share, and audit API keys across providers — with encryption at rest, role-based access, and an activity trail.
 
+[![verify](https://github.com/WinterWizad/api-key-vault/actions/workflows/verify.yml/badge.svg)](https://github.com/WinterWizad/api-key-vault/actions/workflows/verify.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 ![API Key Vault social preview](docs/social-preview.png)
 
 ![Dashboard](docs/screenshots/01-dashboard.png)
@@ -20,6 +23,8 @@ Every project ends up with a scatter of provider keys: one in a `.env`, one in a
 | Keys | Sharing | Providers |
 | --- | --- | --- |
 | ![API keys](docs/screenshots/02-keys.png) | ![Sharing](docs/screenshots/03-sharing.png) | ![Providers](docs/screenshots/04-providers.png) |
+
+![Demo: signing in, opening the key list and the sharing page](docs/screenshots/05-demo.gif)
 
 ## Capabilities
 
@@ -123,6 +128,13 @@ TECHNICAL_DOCUMENTATION.md   Deeper schema, flow, and API notes
 ## Design
 
 Warm off-white canvas, pure black ink, one high-voltage orange accent, zero border radius, monospace labels. The intent is a tool that looks like an instrument rather than a dashboard template.
+
+## Roadmap
+
+- Replace `crypto-js` (no longer maintained) with `node:crypto` AES-256-GCM
+- A key-rotation migration for `ENCRYPTION_KEY`
+- Rate limiting on the auth routes
+- Automated encrypted backups of the SQLite volume
 
 ## License
 
